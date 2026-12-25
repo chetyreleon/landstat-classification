@@ -1,0 +1,7 @@
+,F1-macro (CV),Accuracy,F1-macro
+Baseline,0.0649,0.2305,0.0624
+Decision Tree,0.8332,0.8525,0.8343
+Random Forest,0.8881,0.9110,0.8964
+KNN,0.8910,0.9030,0.8896
+SVM,0.8932,0.9115,0.8994
+CatBoost,0.8992,0.9115,0.8982
